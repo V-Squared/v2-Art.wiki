@@ -35,6 +35,13 @@
 - **SVG** Scalable Vector Graphics. We use it for Illustrations and Composite Drawings. PDF and AI could serve the same purpose, but .svg can be rendered natively in the browser without a plugin. Another bonus is that it is the file format of choice to build interactive technical illustrations, which are brilliant when making the user explore complex technical relationships. This way the reader can learn complex relationships in an easy playful way rather than study hard.
 - **STL** 3D file. Can not contain color information, but ideal to transfer production 3D design data, e.g. for 3D printing or CNC cut. GitHub not only comes with a powerful STL viewer, but even with a Diff-Viewer → [GitHub►STL-Diff-Viewer](https://help.github.com/articles/3d-file-viewer/)
 
+## Notes on best file format for alpha
+- **Simple 1 bit alpha:** PNG8. Very small file size. Alpha has aliasing (1 bit). Only few colors Good for illustrations, not good for all photos or large photos. Small photos with few colors may work.
+- **8 bit alpha:**
+   - PNG24 Has alpha. Browsers support it. But file size is 500% of jpg file (tested in GIMP). For this reason we use PNG24 for design files but rarely for production files
+   - jpeg2000 does alpha. But browsers do not widely support it and GIMP can not save it without a plugin. The available plugin is very old and not widely supported.
+   - [Create Canvas with alpha from two jpg files: 1) Image 2)Alpha](http://jim.studt.net/jpeg-alpha/) Requires some coding. Size savings are significant, but so is the coding effort.
+
 # Standardized Image sizes
 ## Use of Standard Sizes:
 | Name | Size in Pixel | Use |
