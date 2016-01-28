@@ -1,5 +1,5 @@
 # Table of Contents
-- [Motivation to create new Workflows](https://github.com/V-Squared/v2-Art/wiki/About-V%C2%B2Art/_edit#motivation-to-create-new-workflows)
+- [Motivation to create new Workflows](https://github.com/V-Squared/v2-Art/wiki/About-V%C2%B2Art/#motivation-to-create-new-workflows)
 - [What Art do we use and create](#motivation-to-create-new-workflows)
 - [Publication Platform for our Art]
 - [Who is this Art Workflow for]
