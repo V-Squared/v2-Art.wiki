@@ -1,12 +1,12 @@
 # Table of Contents
 - [Motivation to create new Workflows](#motivation-to-create-new-workflows)
 - [What Art do we use and create](#what-art-do-we-use-and-create)
-- [Publication Platform for our Art]
-- [Who is this Art Workflow for]
-- [Articles in this Series]
-- [Features of our Art Workflow]
-- [Full documentation / Easy to learn]
-- [Other Workflows that we tried]
+- [Publication Platform for our Art](#publication-platform-for-our-art)
+- [Who is this Art Workflow for](#who-is-this-art-workflow-for)
+- [Articles in this Series](#articles-in-this-series)
+- [Features of our Art Workflow](#features-of-our-art-workflow)
+- [Full documentation / Easy to learn](#full-documentation--easy-to-learn)
+- [Other Workflows that we tried](#other-workflows-that-we-tried)
 
 
 # Motivation to create new Workflows
@@ -75,36 +75,39 @@ The GitHub features to managing Art are wonderful. In fact, in my research to fi
 - Further Reading
 
 # Features of our Art Workflow
-- **Easy to use:**
+- **Easy to use:** *V²Art does not add to the inherent complexities of creating Artwork*
    - **No new Apps:** Occasional Contributor can work without learning new apps
    - **Any OS:** Contributor can use any OS (Win, Mac, Linux)
    - **Any common Designer App:** Compatible with any any Image Processor and any Vector App
 - **Easy to learn:** 
-   - **Very Structured:** 
-   - **Full Documentation:**
+   - **Very Structured:** One of the biggest hurdles to learn any complete Art Workflow is its complexity. V²Art Workflow are very structured which helps the student to slice the learn materials into manageable pieces.
+   - **Full Documentation:** We are not there yet but we keep adding documentation to eventually include all steps in all workflows.
    - **SEF document URLs:**
-- **Safe Image Library:**
-   - **Revision Management:** 
-   - **Time Machine:** (go back to previous versions)
-   - **Git Support:** makes frequent contributor more productive
-- **Fast Image Usage:**
+      - SEF is short for "Search Engine Friendly" and as such helps to find the right Article
+      - SEF is actually friendly to humans too. You can easier navigate or share links
+- **Safe Image Library:** *Safe as in once you committed your work into V²Art it is impossible to loose it*
+   - **Revision Management:** Prevent overwriting each others work in a Team
+   - **Time Machine:** Go back to previous versions in case new revisions have problems
+   - **GitHub:** Provides Revision Management Server with complimentary web UI
+   - **Git Support:** Makes frequent contributors more productive
+- **Fast Usage of Art:** *Users can quickly find, link or modify existing Art*
    - **Fast to find Images:**
-      - **Catalog of Image Lib:** 
-      - **Catalog of Icon Lib:** with lots of file info
-      - **References in Design ReadMe:**
-   - **On/Off for Shadows:** can be turned on or off
-   - **Production Format readily available:** 
-   - **Instant Image Hosting:**
+      - **Catalog of Image Lib:** If you do not know search words for the Art you are looking for you can browse the visual catalog. If you do know search words you can use Google to find the image you are looking for.
+      - **Catalog of Icon Lib:** Same as above for Icons
+      - **References in Design ReadMe:** If images from other folders are used in a composite then you can quickly find them using the URLs in the ReadMe.md file.
+   - **On/Off for Shadows:** Sometimes you need the subject to have a shadow. Sometimes you don't. Our design files have both options.
+   - **Production Format readily available:** Different sizes are readily available in jpg format. 
+   - **Instant Image Hosting:** The jpg files are ready to be linked in web sites, wikis and Trello Cards.
 - **High Image Quality:**
-   - **Quality Transparency:** 
-   - **Quality Shadows:**
+   - **Quality Transparency:** 8 bit alpha channel with quality mask
+   - **Quality Shadows:** Different shadow sizes available. Separation of Shadow and subject allows for selective image processing and sharpening, adding to the perceived quality of the shadow.
    - **Quality Sharpening:** No soft images and no over sharpening with halos either.
-   - **No aliasing of sharp edges:** in images
-- **High Consistency:**
-   - **Standardization:**
-   - **Consistent Color Theme:**
-   - **Design ReadMe:**
-   - **No Image Redundancy:**
+   - **No aliasing of sharp edges:** We solved the problem of GIMP to deliver aliasing of edges after scaling
+- **High Consistency:** *Mix and match artwork from different times and artists and they still jive!*
+   - **Standardization:** Image sizes, aspect ratios, file name conventions and more ... 
+   - **Consistent Color Theme:** Table of colors that work together with use cases and examples
+   - **Design ReadMe:** Easy to look up related files or special treatments
+   - **No Image Redundancy:** Redundancy is the mother of inconsistency
 
 # Full documentation / Easy to learn
 We standardize workflow / files / guidelines and sharing. We also provide full documentation. This makes it easy for new contributors to use the vast resources / ready made images of V²Art and at the same time produce new Art work that is consistent with V²Art Guide lines. We are documenting only what makes our workflow special. Common knowledge on how to use GIMP / InkScape / Photoshop / Illustrator / GitHub is readily available on the Internet and will not be repeated by us.
