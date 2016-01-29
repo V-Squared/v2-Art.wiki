@@ -2,7 +2,7 @@
 
 - [Which software use when](#which-software-use-when)
 - [Which file format use when](#which-file-format-use-when)
-- [Standardized Image Image sizes](#standardized-image-sizes)
+- [Standardized Image sizes](#standardized-image-sizes)
 - [Why is standardizing image sizes a big deal](#why-is-standardizing-image-sizes-a-big-deal)
 
 
