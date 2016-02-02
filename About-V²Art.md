@@ -68,6 +68,7 @@ The GitHub features to managing Art are wonderful. In fact, in my research to fi
 - [Standardization](Standardization/)
 - Photo Workflows
 - Illustration Workflows
+- Consistent Color
 - Revision Management
 - Folder and File Structure
 - Choosing Image Processor
