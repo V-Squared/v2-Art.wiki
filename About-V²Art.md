@@ -64,6 +64,7 @@ The GitHub features to managing Art are wonderful. In fact, in my research to fi
 - Introduction
 - How to use existing Art
 - Powerful Catalog
+- Management
 - Image Quality
 - File Size and Compression
 - [Standardization](Standardization/)
