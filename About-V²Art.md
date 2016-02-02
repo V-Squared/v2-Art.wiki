@@ -30,10 +30,8 @@ Illustrations differ from Photos that they are drawn with an Illustration App, r
 Icons are very small, very optimized Illustrations. We are building a Library to make it fast to add Icons in writing to make reading more joyful. We just have begun building our Icon Library and documentation.
 ## Movies
 Movies are a lot of work to do, but once done they make it much more convenient for the viewer to learn something new. Our Movie production is still in the beginning. Whenever possible we will publish here our workflow to share which what we have learned. Eventually we plan to share the full quality clips on Flickr and the XML Edit lists on GitHub, allowing to share full movie projects in Open Source. We are using Lightworks as Video Editing Software, which can be used freely without limitations of editing features. Hollywood movies are made with it and it is not demanding on the hardware.
-## Interactive Illustrations
-We just have begun using them. When made properly an interactive App can spare the user pages of hard to digest writing and replace it with an interactive app, that can be as much fun to use than playing a game. Not only do you have more fun learning, but also you will remember better what you learned with interaction. 
-## Interactive Movies
-Another new territory for us. We just finished developing our first interactive movie application for education purposes on the Feature Pages of ViCase. We are excited about this new medium and as time permits we will document and share what we are learning.
+## Interactive Art
+We have just begun using them. When made properly an interactive Art App can spare the user pages of hard to digest writing. Exploring and Interactive App can be as much fun as playing a game. Not only do you have more fun learning, but you also you will remember better what you learned through visual interaction rather than passively consuming a text. 
 
 # Publication Platform for our Art
 In the past we exclusively published in print media. But recently we only publish on the web. The advantages are simply too big:
@@ -70,6 +68,7 @@ The GitHub features to managing Art are wonderful. In fact, in my research to fi
 - [Standardization](Standardization/)
 - Photo Workflows
 - Illustration Workflows
+- Icons Workflows
 - Movie Workflows
 - Interactive Art Workflows
 - Consistent Color
