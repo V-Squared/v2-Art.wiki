@@ -62,7 +62,7 @@ The GitHub features to managing Art are wonderful. In fact, in my research to fi
 # Articles in this Series
 
 - Introduction
-- How to use existing Art
+- Publication of existing Art
 - Powerful Catalog
 - Management
 - Image Quality
