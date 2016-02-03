@@ -59,23 +59,28 @@ The GitHub features to managing Art are wonderful. In fact, in my research to fi
 
 # Articles in this Series
 
-- Introduction
-- Publication of existing Art
-- Powerful Catalog
-- Image Quality
-- File Size and Compression
+- About V²Art
+- Workflows
+   - Finding Art
+   - Publishing Art
+   - Art Workflow Management
+   - Photo Workflows
+   - Illustration Workflows
+   - Icons Workflows
+   - Movie Workflows
+   - Interactive Art Workflows
 - [Standardization](Standardization/)
-- Art Workflow Management
-- Photo Workflows
-- Illustration Workflows
-- Icons Workflows
-- Movie Workflows
-- Interactive Art Workflows
-- Consistent Color
-- Revision Management
-- Folder and File Structure
-- Choosing Image Processor
-- Choosing Drawing App
+   - Image Quality
+   - Consistent Styles
+   - File Size and Compression
+   - Folder and File Structure
+- Tools
+   - Art Catalog
+   - Consistent Color
+   - Revision Management
+   - Choosing Image Processor
+   - Choosing Drawing App
+   - Missing Manual GIMP
 - Further Reading
 
 # Features of our Art Workflow
